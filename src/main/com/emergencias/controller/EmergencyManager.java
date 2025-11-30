@@ -17,7 +17,7 @@ public class EmergencyManager {
 
     public void procesarEmergencia(String tipo, String ubicacion, UserData user) {
         EmergencyEvent evento = detector.detectarEmergencia(tipo, ubicacion, user);
-        alert.enviarAlerta(evento);
+        alert.sendAlert(evento);
     }
 }
 
