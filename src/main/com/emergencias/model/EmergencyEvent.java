@@ -4,7 +4,7 @@ public class EmergencyEvent {
 
     private String tipo;
     private String ubicacion;
-    private UserData usuario;   // ahora es UserData, no String
+    private UserData usuario;
 
     public EmergencyEvent(String tipo, String ubicacion, UserData usuario) {
         this.tipo = tipo;
